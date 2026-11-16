@@ -7,34 +7,37 @@
 
 <br>
 
-Hi, I'm Frank: a data and business analyst with a UX background, and a cook on the side.
+Hi, I'm Frank: a data and business analyst with a UX background, and a cook on&nbsp;the&nbsp;side.
 
-I serve fun, hopefully, meaningful products and Sichuan (Szechwan) cuisine.  
-*Both only count if you come back for more...*
+I make fun, meaningful products, and&nbsp;Sichuan&nbsp;food.  
+*Both only count if you come back&nbsp;for&nbsp;seconds.*
 
-**Things I've made [frankfu.me/#work →](https://frankfu.me/#work)**
+### Things I've made
 
-- **Agentic reporting flow** at BioMarin → [case study](https://frankfu.me/works/biomarin)
-- **Clinical trial risk model** → [case study](https://frankfu.me/works/clinical-trial-risk)
-- **My Brain**, like literally, my digital self with ∞ memory → [live demo](https://frankfu.me/works/brain)
-- Plus data pipelines, dashboards, agents, apps, and whatever else gets stuck in my head
+- **Agentic reporting flow** at BioMarin&nbsp;→&nbsp;[see&nbsp;more](https://frankfu.me/works/biomarin)
+- **AI quality framework** for Microsoft, on the quality AI quietly loses&nbsp;→&nbsp;[see&nbsp;more](https://frankfu.me/works/microsoft-capstone)
+- **My Brain**, like literally, my digital self with ∞ memory&nbsp;→&nbsp;[see&nbsp;more](https://frankfu.me/works/brain)
+- Plus data pipelines, dashboards, agents, apps, and whatever else gets stuck in&nbsp;my&nbsp;head
+
+**The rest are on my site: [frankfu.me/#work →](https://frankfu.me/#work)**
 
 ### Now shipping
 
 Every project has a public log of what I changed and why, so you can judge the work for yourself.
 
-**Have a look if you're curious: [frankfu.me/progress →](https://frankfu.me/progress)**
+**Have a look if you're curious: [frankfu.me/progress →](https://frankfu.me/progress)**
 
 ### Toolbox
 
 **Analysis** &nbsp; `SQL` `Python` `R`  
-**Data & BI** &nbsp; `Databricks` `Snowflake` `Power BI` `Tableau`  
+**Data & BI** &nbsp; `Databricks` `Snowflake` `Power BI` `Tableau`  
 **AI** &nbsp; `LLM agents` `RAG` `evals`
 
-Basically everything you'd expect on a DA/BA/PM profile. These tools get a lot more interesting once you start mixing your own combinations.
+Basically everything you'd expect on a DA/BA/PM profile. These tools get a lot more interesting once you start mixing your own&nbsp;combinations.
 
 ---
 
-Graduating from UCLA Anderson's MS in Business Analytics in **December 2026**, and looking for **full-time data and product roles**.
+Graduating from UCLA Anderson's MS in Business Analytics in **December 2026**.  
+Next, I'm looking for a team where caring too much is normal, half-formed ideas get a fair hearing, and the work outlives the meeting it was&nbsp;made&nbsp;for.
 
-If you made it this far, you should probably say hi on **[LinkedIn](https://linkedin.com/in/frank-fu-jiajun)** or at **[frankfu1747@gmail.com](mailto:frankfu1747@gmail.com)**.
+If you made it this far, why don't you say hi on **[LinkedIn](https://linkedin.com/in/frank-fu-jiajun)** or at **[frankfu1747@gmail.com](mailto:frankfu1747@gmail.com)**?
