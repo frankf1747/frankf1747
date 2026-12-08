@@ -2,8 +2,9 @@
 
 The cover is the portfolio's link-preview card (lib/og-card.tsx in the
 Portfolio repo) brought to life: the field of mono characters keeps
-flickering, and every couple of seconds a kitchen call (SO WHAT?, TASTE
-IT, MORE CHILI) surfaces out of the noise in the accent colour. The
+flickering, and every couple of seconds a step of the work (SO WHAT?,
+WHY?, PULL IT, TEST IT, SHIP IT, IN USE) surfaces out of the noise in the
+accent colour, the thread from a messy question to something in use. The
 headline decodes letter by letter once, like the site's nav.
 
 GitHub shows a README image through <img>, which allows CSS animation but
@@ -34,13 +35,13 @@ THEMES = {
 W, H = 1200, 556
 X = 70
 KICKER = "DATA & PRODUCT  ·  LOS ANGELES"
-HEADLINE = ["I COOK THINGS", "UNTIL THEY'RE WELL DONE."]
-SUB = "Products, insights and dishes, all from my own recipes."
+HEADLINE = ["EVERY MESS HAS", "ONE THREAD WORTH PULLING."]
+SUB = "I start in the tangle, and pull until it's built."
 CTA = "FRANKFU.ME  →"
 
 # What surfaces from the field, in order, one every SLOT seconds. Each word
 # owns its own row so no two ever claim the same cell.
-WORDS = [(1, "SO WHAT?"), (3, "TASTE IT"), (5, "MORE CHILI"), (2, "RECOOK"), (4, "SHIP IT"), (0, "SERVED")]
+WORDS = [(1, "SO WHAT?"), (3, "WHY?"), (5, "PULL IT"), (2, "TEST IT"), (4, "SHIP IT"), (0, "IN USE")]
 SLOT = 2.2
 GLYPHS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789#/;:,."
 SCRAMBLE = "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789#/"
@@ -182,7 +183,7 @@ text{{font:500 27px M;text-anchor:middle;fill:{theme["text"]}}}
 @keyframes hold{{from,to{{opacity:0}}}}
 @keyframes blink{{50%{{opacity:0}}}}
 @media (prefers-reduced-motion:reduce){{*{{animation:none!important}}.s,.w,.h{{display:none}}}}"""
-    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="I cook things until they're well done. Products, insights and dishes, all from my own recipes.">
+    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="Every mess has one thread worth pulling. I start in the tangle, and pull until it's built.">
   <style>{css}</style>
   <rect width="{W}" height="{H}" rx="14" fill="{theme["ground"]}"/>
   <g>

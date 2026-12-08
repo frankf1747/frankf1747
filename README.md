@@ -1,7 +1,7 @@
 <a href="https://frankfu.me">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-    <img alt="I cook things until they're well done. Products, insights and dishes, all from my own recipes." src="assets/header-light.svg" width="100%">
+    <img alt="Every mess has one thread worth pulling. I start in the tangle, and pull until it's built." src="assets/header-light.svg" width="100%">
   </picture>
 </a>
 
